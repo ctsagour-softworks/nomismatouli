@@ -158,62 +158,82 @@
     "year": null
   },
   {
-    "id": "C-0010",
-    "type": "stamp",
-    "country": "",
-    "year": null,
-    "title_el": "AUSTRALIA [40] #738",
-    "title_en": "AUSTRALIA [40] #738",
     "catalog_ref": "",
+    "country": "",
     "grade": "",
-    "price_eur": 1.5,
-    "status": "available",
+    "id": "C-0010",
     "images": [
       "C-0010-a.jpg",
       null
     ],
     "notes_el": "AUSTRALIA, λοτ από 40 γραμματόσημα, 1.5 ευρώ, Σφραγισμένα\n",
     "notes_en": "AUSTRALIA, lot of 40 stamps, 1.5 euros, Cancelled",
+    "price_eur": 1.5,
     "son_note_el": "",
-    "son_note_en": ""
+    "son_note_en": "",
+    "status": "available",
+    "title_el": "AUSTRALIA [40] #738",
+    "title_en": "AUSTRALIA [40] #738",
+    "type": "stamp",
+    "year": null
   },
   {
-    "id": "C-0011",
-    "type": "stamp",
-    "country": "GR",
-    "year": null,
-    "title_el": "GREECE [50] #739",
-    "title_en": "GREECE [50] #739",
     "catalog_ref": "",
+    "country": "GR",
     "grade": "USED",
-    "price_eur": 3,
-    "status": "available",
+    "id": "C-0011",
     "images": [
       "C-0011-a.jpg",
       "C-0011-b.jpg"
     ],
     "notes_el": "GREECE, λοτ από 50 γραμματόσημα, 3 ευρώ, Σφραγισμένα\n",
     "notes_en": "GREECE, lot of 50 stamps, 3 euros, Stamped",
+    "price_eur": 3,
     "son_note_el": "",
-    "son_note_en": ""
+    "son_note_en": "",
+    "status": "available",
+    "title_el": "GREECE [50] #739",
+    "title_en": "GREECE [50] #739",
+    "type": "stamp",
+    "year": null
   },
   {
-    "id": "C-0012",
-    "type": "stamp",
-    "country": "",
-    "year": null,
-    "title_el": "HUNGARY [34] #740",
-    "title_en": "HUNGARY [34] #740",
     "catalog_ref": "",
+    "country": "",
     "grade": "USED",
-    "price_eur": 4,
-    "status": "available",
+    "id": "C-0012",
     "images": [
       "C-0012-a.jpg",
       "C-0012-b.jpg"
     ],
     "notes_el": "HUNGARY, λοτ από 34 γραμματόσημα, 4 ευρώ, Σφραγισμένα\n",
     "notes_en": "HUNGARY, lot of 34 stamps, 4 euros, Cancelled",
+    "price_eur": 4,
+    "son_note_el": "",
+    "son_note_en": "",
+    "status": "available",
+    "title_el": "HUNGARY [34] #740",
+    "title_en": "HUNGARY [34] #740",
+    "type": "stamp",
+    "year": null
+  },
+  {
+    "id": "C-0013",
+    "type": "stamp",
+    "country": "",
+    "year": null,
+    "title_el": "Czechoslovakia [37] #741 ",
+    "title_en": "Czechoslovakia [37] #741 ",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 5,
+    "status": "available",
+    "images": [
+      "C-0013-a.jpg",
+      "C-0013-b.jpg"
+    ],
+    "notes_el": "Czechoslovakia, λοτ από 37 γραμματόσημα, 5 ευρώ, Σφραγισμένα\n",
+    "notes_en": "Czechoslovakia, lot of 37 stamps, 5 euros, Cancelled",
     "son_note_el": "",
     "son_note_en": ""
   }
