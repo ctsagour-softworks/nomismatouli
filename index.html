@@ -1176,13 +1176,13 @@
     </h1>
     <div class="hero-meta">
       <p class="tagline">
-        <span class="el">Διπλά νομίσματα και γραμματόσημα από τη συλλογή μας στην Κω.</span>
-        <span class="en">Duplicate coins and stamps from our collection on Kos.</span>
+        <span class="el">Διπλά νομίσματα και γραμματόσημα από τη συλλογή μου στην Κω.</span>
+        <span class="en">Duplicate coins and stamps from my collection on Kos.</span>
       </p>
       <div class="credits">
         <span class="dot">●</span>
-        <span class="el">από τον Χρήστο &amp; τους Υιούς του</span>
-        <span class="en">by Chris &amp; his sons</span>
+        <span class="el">από τον Χρήστο</span>
+        <span class="en">by Chris</span>
         <span class="dot">●</span>
         <span>EST. 2026</span>
       </div>
@@ -1201,13 +1201,11 @@
     <span class="en">— A note</span>
   </div>
   <div class="intro-body">
-    <p class="el">Είμαι ο Χρήστος, συλλέκτης νομισμάτων και γραμματοσήμων εδώ και χρόνια. Αυτό το μικρό site το φτιάχνω μαζί με τους γιούς μου Ανδρέα και Μάνο — βοηθάνε με την καταχώρηση, διαλέγουν τα αγαπημένα τους, και γράφουν σημειώσεις για κάποια κομμάτια.</p>
-    <p class="el">Όλα όσα βλέπετε εδώ είναι διπλά κομμάτια από τη συλλογή μας. Τα πουλάμε για να αγοράζουμε άλλα που μας λείπουν. Οι συναλλαγές γίνονται πάντα από κοντά στην Κω, — χωρίς αποστολές, χωρίς πλατφόρμες, χωρίς προμήθειες.</p>
-    <p class="en">I'm Chris, a long-time coin and stamp collector. I put this little site together with my sons Andreas and Manos — they help with the cataloguing, pick their favourites, and write notes on certain pieces.</p>
-    <p class="en">Everything here is a duplicate from our collection. We sell to fund pieces we still need. All transactions happen in person on Kos, cash in hand — no shipping, no platforms, no fees.</p>
+    <p class="el">Συλλέκτης από την Κω, πουλάω τα διπλά της συλλογής μου για να αγοράσω όσα μου λείπουν. Συνάντηση από κοντά στην Κω ή αποστολή, χωρίς προμήθειες.</p>
+    <p class="en">I'm a collector from Kos, selling the duplicates of my collection to buy the pieces I still need. Meet in person on Kos or have them shipped, with no commissions.</p>
     <p class="signature">
-      <span class="el">Χρήστος &amp; Υιοί</span>
-      <span class="en">Chris &amp; sons</span>
+      <span class="el">Χρήστος</span>
+      <span class="en">Chris</span>
     </p>
   </div>
 </section>
@@ -1250,8 +1248,8 @@
   <div class="meetup-inner">
     <div>
       <div class="meetup-label">
-        <span class="el">— Συνάντηση</span>
-        <span class="en">— Meet-up</span>
+        <span class="el">— Συνάντηση ή αποστολή</span>
+        <span class="en">— Meet-up or shipping</span>
       </div>
       <h3>
         <span class="el">Από κοντά,<br>στο <span class="accent">νησί</span>.</span>
@@ -1260,8 +1258,8 @@
     </div>
     <div class="meetup">
       <p class="meetup-body">
-        <span class="el">Προτιμάμε ανοιχτά, γνωστά σημεία, ημέρα. Διαλέξτε ένα από τα παρακάτω, ή προτείνετέ μας κάτι άλλο στο νησί.</span>
-        <span class="en">We prefer well-known, open spots during daytime. Pick one of these, or suggest somewhere else on the island.</span>
+        <span class="el">Προτιμώ ανοιχτά, γνωστά σημεία, ημέρα. Διαλέξτε ένα από τα παρακάτω, ή προτείνετέ μου κάτι άλλο στο νησί.</span>
+        <span class="en">I prefer well-known, open spots during daytime. Pick one of these, or suggest somewhere else on the island.</span>
       </p>
       <ul class="meetup-list">
         <li>
@@ -1288,12 +1286,16 @@
         <li>
           <span class="num">04</span>
           <span>
-            <span class="el">Άλλη τοποθεσία στο νησί — ρωτήστε μας</span>
+            <span class="el">Άλλη τοποθεσία στο νησί — ρωτήστε με</span>
             <span class="en">Other spot on the island — just ask</span>
           </span>
         </li>
       </ul>
       <p class="meetup-body" style="margin-top:24px;font-size:14px;">
+        <span class="el"><strong>Αποστολή:</strong> 3€ με πληρωμή PayPal ή 5€ με αντικαταβολή. Δωρεάν για παραγγελία 30€ και άνω.</span>
+        <span class="en"><strong>Shipping:</strong> 5€ flat, worldwide. Free for orders over 30€.</span>
+      </p>
+      <p class="meetup-body" style="margin-top:12px;font-size:14px;">
         <span class="el"><strong>Κρατήσεις:</strong> μέχρι 48 ώρες χωρίς προκαταβολή. Μετά, το κομμάτι επιστρέφει στη λίστα.</span>
         <span class="en"><strong>Reservations:</strong> up to 48h without a deposit. After that, the piece goes back on the list.</span>
       </p>
@@ -1338,6 +1340,10 @@
     messenger: "your.facebook.username",
     email:     "you@example.com"
   };
+
+  // a button is shown only when its real details have been filled in
+  const has = k => !!CONTACT[k] && !/XXX|^your\.|@example\./.test(CONTACT[k]);
+  const anyContact = () => Object.keys(CONTACT).some(has);
 
   let CATALOG = [];
   let state = { lang: 'el', filter_type: 'all', search: '' };
@@ -1411,12 +1417,13 @@
   const LABELS = {
     el: {
       searchPlaceholder: 'Αναζήτηση…',
-      showing: 'Δείχνουμε', of: 'από', items: 'κομμάτια',
+      showing: 'Βλέπετε', of: 'από', items: 'κομμάτια',
       none: 'Δεν βρέθηκε τίποτα με αυτά τα κριτήρια.',
       loadError: 'Δεν φορτώθηκε ο κατάλογος.',
       front: 'Εμπρός', back: 'Πίσω',
       catalog: 'Κατάλογος', grade: 'Κατάσταση', year: 'Έτος', country: 'Χώρα',
       contactHeading: 'Επικοινωνία',
+      contactSoon: 'Τα στοιχεία επικοινωνίας μπαίνουν σύντομα',
       viber: 'Viber', whatsapp: 'WhatsApp', messenger: 'Messenger', email: 'Email',
       sold: 'ΠΟΥΛΗΘΗΚΕ', reserved: 'ΚΡΑΤΗΣΗ',
       reservedNote: 'Έχει κράτηση αυτή τη στιγμή — επικοινωνήστε για λίστα αναμονής.',
@@ -1444,6 +1451,7 @@
       front: 'Front', back: 'Back',
       catalog: 'Catalog', grade: 'Grade', year: 'Year', country: 'Country',
       contactHeading: 'Get in touch',
+      contactSoon: 'Contact details coming soon',
       viber: 'Viber', whatsapp: 'WhatsApp', messenger: 'Messenger', email: 'Email',
       sold: 'SOLD', reserved: 'RESERVED',
       reservedNote: 'Currently reserved — get in touch for the waitlist.',
@@ -1644,12 +1652,12 @@
       contactHtml = `
         <div class="contact-section">
           ${reservedBadge}
-          <div class="contact-heading">${L.contactHeading}</div>
+          <div class="contact-heading">${anyContact() ? L.contactHeading : L.contactSoon}</div>
           <div class="contact-buttons">
-            <a class="contact-btn viber" href="${viberUrl}">${viberSvg} ${L.viber}</a>
-            <a class="contact-btn whatsapp" href="${whatsappUrl}" target="_blank" rel="noopener">${waSvg} ${L.whatsapp}</a>
-            <a class="contact-btn messenger" href="${messengerUrl}" target="_blank" rel="noopener">${fbSvg} ${L.messenger}</a>
-            <a class="contact-btn email" href="${mailUrl}">${mailSvg} ${L.email}</a>
+            ${has('viber') ? `<a class="contact-btn viber" href="${viberUrl}">${viberSvg} ${L.viber}</a>` : ''}
+            ${has('whatsapp') ? `<a class="contact-btn whatsapp" href="${whatsappUrl}" target="_blank" rel="noopener">${waSvg} ${L.whatsapp}</a>` : ''}
+            ${has('messenger') ? `<a class="contact-btn messenger" href="${messengerUrl}" target="_blank" rel="noopener">${fbSvg} ${L.messenger}</a>` : ''}
+            ${has('email') ? `<a class="contact-btn email" href="${mailUrl}">${mailSvg} ${L.email}</a>` : ''}
           </div>
         </div>`;
     }
@@ -1795,12 +1803,12 @@
 
     const sendButtons = canSend ? `
       <div class="notebook-actions">
-        <div class="send-heading">${L.sendVia}</div>
+        <div class="send-heading">${anyContact() ? L.sendVia : L.contactSoon}</div>
         <div class="contact-buttons">
-          <a class="contact-btn viber" href="${viberUrl}">${ICONS.viber} ${L.viber}</a>
-          <a class="contact-btn whatsapp" href="${whatsappUrl}" target="_blank" rel="noopener">${ICONS.whatsapp} ${L.whatsapp}</a>
-          <a class="contact-btn messenger" href="${messengerUrl}" target="_blank" rel="noopener">${ICONS.messenger} ${L.messenger}</a>
-          <a class="contact-btn email" href="${mailUrl}">${ICONS.email} ${L.email}</a>
+          ${has('viber') ? `<a class="contact-btn viber" href="${viberUrl}">${ICONS.viber} ${L.viber}</a>` : ''}
+          ${has('whatsapp') ? `<a class="contact-btn whatsapp" href="${whatsappUrl}" target="_blank" rel="noopener">${ICONS.whatsapp} ${L.whatsapp}</a>` : ''}
+          ${has('messenger') ? `<a class="contact-btn messenger" href="${messengerUrl}" target="_blank" rel="noopener">${ICONS.messenger} ${L.messenger}</a>` : ''}
+          ${has('email') ? `<a class="contact-btn email" href="${mailUrl}">${ICONS.email} ${L.email}</a>` : ''}
         </div>
         <button class="clear-btn" onclick="if(confirm('${L.clearNotebook}?'))clearNotebook()">${L.clearNotebook}</button>
       </div>` : `
