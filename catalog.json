@@ -1,239 +1,301 @@
 [
   {
-    "catalog_ref": "",
-    "country": "",
-    "grade": "USED",
-    "id": "C-0001",
-    "images": [
-      "C-0001-a.jpg",
-      null
-    ],
-    "notes_el": "Συλλογή των 6 γραμματοσήμων",
-    "notes_en": "Collection of 6 stamps",
-    "price_eur": 3,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "#625_6_MOZAMBIQUE COMPANY",
-    "title_en": "#625_6_MOZAMBIQUE COMPANY",
+    "id": "L-0015",
     "type": "stamp",
-    "year": null
+    "country": "GR",
+    "year": null,
+    "title_el": "Greece [51] #15",
+    "title_en": "Greece [51] #15",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 4.5,
+    "status": "available",
+    "images": [
+      "L-0015-f39a9e9aed62.jpg",
+      "L-0015-95e748526b82.jpg"
+    ],
+    "notes_el": "Λοτ από 51 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 25,25€.",
+    "notes_en": "Lot of 51 stamps, used. StampWorld catalogue value: 25,25€.",
+    "son_note_el": "",
+    "son_note_en": ""
   },
   {
+    "id": "L-0014",
+    "type": "stamp",
+    "country": "GR",
+    "year": null,
+    "title_el": "Greece [54] #14",
+    "title_en": "Greece [54] #14",
     "catalog_ref": "",
-    "country": "",
     "grade": "USED",
-    "id": "C-0002",
+    "price_eur": 5,
+    "status": "available",
     "images": [
-      "C-0002-a.jpg",
-      null
+      "L-0014-6f57116f688b.jpg",
+      "L-0014-18b0177343c5.jpg"
     ],
-    "notes_el": "2 γραμματόσημα",
-    "notes_en": "2 stamps",
+    "notes_el": "Λοτ από 54 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 23,50€.",
+    "notes_en": "Lot of 54 stamps, used. StampWorld catalogue value: 23,50€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0013",
+    "type": "stamp",
+    "country": "GR",
+    "year": null,
+    "title_el": "Greece [47] #13",
+    "title_en": "Greece [47] #13",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 4.5,
+    "status": "available",
+    "images": [
+      "L-0013-6e6cd9a8749a.jpg",
+      "L-0013-f5f91d514857.jpg"
+    ],
+    "notes_el": "Λοτ από 47 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 20,75€.",
+    "notes_en": "Lot of 47 stamps, used. StampWorld catalogue value: 20,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0012",
+    "type": "stamp",
+    "country": "GR",
+    "year": null,
+    "title_el": "Greece [46] #12",
+    "title_en": "Greece [46] #12",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 4.5,
+    "status": "available",
+    "images": [
+      "L-0012-928ddc8e162e.jpg",
+      "L-0012-3143535feee2.jpg"
+    ],
+    "notes_el": "Λοτ από 46 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 17€.",
+    "notes_en": "Lot of 46 stamps, used. StampWorld catalogue value: 17€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0011",
+    "type": "stamp",
+    "country": "GR",
+    "year": null,
+    "title_el": "Greece [46] #11",
+    "title_en": "Greece [46] #11",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 4.5,
+    "status": "available",
+    "images": [
+      "L-0011-88295b2dd968.jpg",
+      "L-0011-fa48fb0f584c.jpg"
+    ],
+    "notes_el": "Λοτ από 46 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 27,25€.",
+    "notes_en": "Lot of 46 stamps, used. StampWorld catalogue value: 27,25€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0010",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [61] #10",
+    "title_en": "Germany, Federal Republic [61] #10",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3,
+    "status": "available",
+    "images": [
+      "L-0010-9ced7f62ad1b.jpg",
+      "L-0010-08eb3d442520.jpg"
+    ],
+    "notes_el": "Λοτ από 61 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 26,75€.",
+    "notes_en": "Lot of 61 stamps, used. StampWorld catalogue value: 26,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0009",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [63] #9",
+    "title_en": "Germany, Federal Republic [63] #9",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 2.5,
+    "status": "available",
+    "images": [
+      "L-0009-641b06403f66.jpg",
+      "L-0009-158dc74653cc.jpg"
+    ],
+    "notes_el": "Λοτ από 63 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 19,75€.",
+    "notes_en": "Lot of 63 stamps, used. StampWorld catalogue value: 19,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0008",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [48] #8",
+    "title_en": "Germany, Federal Republic [48] #8",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 2.5,
+    "status": "available",
+    "images": [
+      "L-0008-30a7a9e398ee.jpg",
+      "L-0008-d841c737aacd.jpg"
+    ],
+    "notes_el": "Λοτ από 48 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 22,50€.",
+    "notes_en": "Lot of 48 stamps, used. StampWorld catalogue value: 22,50€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0007",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [52] #7",
+    "title_en": "Germany, Federal Republic [52] #7",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3.5,
+    "status": "available",
+    "images": [
+      "L-0007-f7c713c7c2de.jpg",
+      "L-0007-5d3ba2cea55a.jpg"
+    ],
+    "notes_el": "Λοτ από 52 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 29,75€.",
+    "notes_en": "Lot of 52 stamps, used. StampWorld catalogue value: 29,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0006",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [55] #6",
+    "title_en": "Germany, Federal Republic [55] #6",
+    "catalog_ref": "",
+    "grade": "USED",
     "price_eur": 2,
     "status": "available",
-    "title_el": "#637_2_Antigua and Barbuda",
-    "title_en": "#637_2_Antigua and Barbuda",
-    "type": "stamp",
-    "year": 1973
-  },
-  {
-    "catalog_ref": "",
-    "country": "",
-    "grade": "USED",
-    "id": "C-0004",
     "images": [
-      "C-0004-a.jpg",
-      null
+      "L-0006-30c557654b62.jpg",
+      "L-0006-8be0f03f86fb.jpg"
     ],
-    "notes_el": "6 γραμματόσημα",
-    "notes_en": "6 stamps",
-    "price_eur": 1,
+    "notes_el": "Λοτ από 55 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 19,25€.",
+    "notes_en": "Lot of 55 stamps, used. StampWorld catalogue value: 19,25€.",
     "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "#455_6_SÃO TOMÉ AND PRÍNCIPE",
-    "title_en": "#455_6_SÃO TOMÉ AND PRÍNCIPE",
-    "type": "stamp",
-    "year": null
+    "son_note_en": ""
   },
   {
-    "catalog_ref": "",
-    "country": "GR",
-    "grade": "USED",
-    "id": "C-0005",
-    "images": [
-      "C-0005-a.jpg",
-      null
-    ],
-    "notes_el": "50 Γραμματόσημα",
-    "notes_en": "50 stamps",
-    "price_eur": 5,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "#669_50_ΕΛΛΑΔΑ",
-    "title_en": "#669_50_GREECE",
+    "id": "L-0005",
     "type": "stamp",
-    "year": null
-  },
-  {
-    "catalog_ref": "",
-    "country": "",
-    "grade": "USED",
-    "id": "C-0006",
-    "images": [
-      "C-0006-a.jpg",
-      null
-    ],
-    "notes_el": "ROMANIA, λοτ από 41 γραμματόσημα, 2,5 ευρώ, Σφραγισμένα\n",
-    "notes_en": "ROMANIA, lot of 41 stamps, 2.5 euros, Cancelled",
-    "price_eur": 2.5,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "ROMANIA [41] #734 ",
-    "title_en": "ROMANIA [41] #734 ",
-    "type": "stamp",
-    "year": null
-  },
-  {
-    "catalog_ref": "",
-    "country": "GR",
-    "grade": "USED",
-    "id": "C-0007",
-    "images": [
-      "C-0007-a.jpg",
-      null
-    ],
-    "notes_el": "GREECE, λοτ από 50 γραμματόσημα, 3 ευρώ, Σφραγισμένα\n",
-    "notes_en": "GREECE, lot of 50 stamps, 3 euros, Stamped",
-    "price_eur": 3,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "GREECE [50] #735 ",
-    "title_en": "GREECE [50] #735 ",
-    "type": "stamp",
-    "year": null
-  },
-  {
-    "catalog_ref": "",
-    "country": "",
-    "grade": "USED",
-    "id": "C-0008",
-    "images": [
-      "C-0008-a.jpg",
-      null
-    ],
-    "notes_el": "ITALY, λοτ από 44 γραμματόσημα, 3 ευρώ, Σφραγισμένα\n",
-    "notes_en": "ITALY, lot of 44 stamps, 3 euros, Cancelled",
-    "price_eur": 2.5,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "#736_44_ITALY",
-    "title_en": "#736_44_ITALY",
-    "type": "stamp",
-    "year": null
-  },
-  {
-    "catalog_ref": "",
-    "country": "",
-    "grade": "USED",
-    "id": "C-0009",
-    "images": [
-      "C-0009-a.jpg",
-      null
-    ],
-    "notes_el": "TURKEY, λοτ από 23 γραμματόσημα, 2,5 ευρώ, Σφραγισμένα\n",
-    "notes_en": "TURKEY, lot of 23 stamps, 2.5 euros, Cancelled",
-    "price_eur": 2.5,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "TURKEY [23] #737 ",
-    "title_en": "TURKEY [23] #737 ",
-    "type": "stamp",
-    "year": null
-  },
-  {
-    "catalog_ref": "",
-    "country": "",
-    "grade": "",
-    "id": "C-0010",
-    "images": [
-      "C-0010-a.jpg",
-      null
-    ],
-    "notes_el": "AUSTRALIA, λοτ από 40 γραμματόσημα, 1.5 ευρώ, Σφραγισμένα\n",
-    "notes_en": "AUSTRALIA, lot of 40 stamps, 1.5 euros, Cancelled",
-    "price_eur": 1.5,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "AUSTRALIA [40] #738",
-    "title_en": "AUSTRALIA [40] #738",
-    "type": "stamp",
-    "year": null
-  },
-  {
-    "catalog_ref": "",
-    "country": "GR",
-    "grade": "USED",
-    "id": "C-0011",
-    "images": [
-      "C-0011-a.jpg",
-      "C-0011-b.jpg"
-    ],
-    "notes_el": "GREECE, λοτ από 50 γραμματόσημα, 3 ευρώ, Σφραγισμένα\n",
-    "notes_en": "GREECE, lot of 50 stamps, 3 euros, Stamped",
-    "price_eur": 3,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "GREECE [50] #739",
-    "title_en": "GREECE [50] #739",
-    "type": "stamp",
-    "year": null
-  },
-  {
-    "catalog_ref": "",
-    "country": "",
-    "grade": "USED",
-    "id": "C-0012",
-    "images": [
-      "C-0012-a.jpg",
-      "C-0012-b.jpg"
-    ],
-    "notes_el": "HUNGARY, λοτ από 34 γραμματόσημα, 4 ευρώ, Σφραγισμένα\n",
-    "notes_en": "HUNGARY, lot of 34 stamps, 4 euros, Cancelled",
-    "price_eur": 4,
-    "son_note_el": "",
-    "son_note_en": "",
-    "status": "available",
-    "title_el": "HUNGARY [34] #740",
-    "title_en": "HUNGARY [34] #740",
-    "type": "stamp",
-    "year": null
-  },
-  {
-    "id": "C-0013",
-    "type": "stamp",
-    "country": "",
+    "country": "DE",
     "year": null,
-    "title_el": "Czechoslovakia [37] #741 ",
-    "title_en": "Czechoslovakia [37] #741 ",
+    "title_el": "Germany, Federal Republic [54] #5",
+    "title_en": "Germany, Federal Republic [54] #5",
     "catalog_ref": "",
     "grade": "USED",
-    "price_eur": 5,
+    "price_eur": 2.5,
     "status": "available",
     "images": [
-      "C-0013-a.jpg",
-      "C-0013-b.jpg"
+      "L-0005-a8eb08f4ffa6.jpg",
+      "L-0005-be8d5202a23f.jpg"
     ],
-    "notes_el": "Czechoslovakia, λοτ από 37 γραμματόσημα, 5 ευρώ, Σφραγισμένα\n",
-    "notes_en": "Czechoslovakia, lot of 37 stamps, 5 euros, Cancelled",
+    "notes_el": "Λοτ από 54 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 19,75€.",
+    "notes_en": "Lot of 54 stamps, used. StampWorld catalogue value: 19,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0004",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [59] #4",
+    "title_en": "Germany, Federal Republic [59] #4",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3.5,
+    "status": "available",
+    "images": [
+      "L-0004-59c6e9ec49f4.jpg",
+      "L-0004-234f6452cb1c.jpg"
+    ],
+    "notes_el": "Λοτ από 59 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 25,50€.",
+    "notes_en": "Lot of 59 stamps, used. StampWorld catalogue value: 25,50€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0003",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [46] #3",
+    "title_en": "Germany, Federal Republic [46] #3",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3,
+    "status": "available",
+    "images": [
+      "L-0003-173d26de61bf.jpg",
+      "L-0003-5eff7f15dabf.jpg"
+    ],
+    "notes_el": "Λοτ από 46 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 22,75€.",
+    "notes_en": "Lot of 46 stamps, used. StampWorld catalogue value: 22,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0002",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [49] #2",
+    "title_en": "Germany, Federal Republic [49] #2",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3,
+    "status": "available",
+    "images": [
+      "L-0002-05a72901869f.jpg",
+      "L-0002-a3f74cfa1478.jpg"
+    ],
+    "notes_el": "Λοτ από 49 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 17,75€.",
+    "notes_en": "Lot of 49 stamps, used. StampWorld catalogue value: 17,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
+    "id": "L-0001",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [35] #1",
+    "title_en": "Germany, Federal Republic [35] #1",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 2.2,
+    "status": "available",
+    "images": [
+      "L-0001-a0a546bba50b.jpg",
+      "L-0001-2d3ffa72e976.jpg"
+    ],
+    "notes_el": "Λοτ από 35 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 21€.",
+    "notes_en": "Lot of 35 stamps, used. StampWorld catalogue value: 21€.",
     "son_note_el": "",
     "son_note_en": ""
   }
