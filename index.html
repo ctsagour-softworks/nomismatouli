@@ -377,7 +377,7 @@
   };
 
   // a button is shown only when its real details have been filled in
-  const has = k => !!CONTACT[k] && !/XXX|^your\.|@example\./.test(CONTACT[k]);
+  const has = k => k === 'form' ? /^AKfy/.test(CONTACT.form || '') : !!CONTACT[k] && !/XXX|^your\.|@example\./.test(CONTACT[k]);
   const anyContact = () => Object.keys(CONTACT).some(has);
 
   // 4.5 -> 4,50€ in Greek, 4.50€ in English
@@ -485,7 +485,7 @@
       formDone: 'Το μήνυμα στάλθηκε. Θα σας απαντήσω στο τηλέφωνο ή στο email που γράψατε.',
       formFailed: 'Το μήνυμα δεν στάλθηκε. Δοκιμάστε ξανά ή γράψτε μου με άλλον τρόπο.',
       formBadReply: 'Γράψτε ένα σωστό τηλέφωνο ή email, για να μπορώ να απαντήσω.',
-      formNote: 'Το μήνυμα μού έρχεται με email μέσω της υπηρεσίας Web3Forms.'
+      formNote: 'Το μήνυμα μού έρχεται με email και κρατιέται σε δικό μου αρχείο, μέσω Google.'
     },
     en: {
       searchPlaceholder: 'Search…',
@@ -519,7 +519,7 @@
       formDone: 'Your message was sent. I will reply to the phone or email you gave.',
       formFailed: 'Your message was not sent. Please try again or contact me another way.',
       formBadReply: 'Please enter a valid phone number or email so I can reply.',
-      formNote: 'Your message reaches me by email through the Web3Forms service.'
+      formNote: 'Your message reaches me by email and is kept in a file of mine, through Google.'
     }
   };
 
@@ -653,7 +653,7 @@
     }).join('');
   }
 
-  // ---------- message form (Web3Forms), shown only when CONTACT.form has a key ----------
+  // ---------- message form (a Google script of the owner), shown only when CONTACT.form has its id ----------
   function mountForm(before, text, subject) {
     if (!has('form') || !before) return;
     const L = LABELS[state.lang];
@@ -683,11 +683,10 @@
     if (button.disabled) return;
     button.disabled = true;
     note.textContent = L.formSending;
-    const data = { access_key: CONTACT.form, subject, from_name: 'Περί Συλλογής', name: f.name.value.trim(), contact: reply, message: f.message.value.trim(), botcheck: f.botcheck.checked };
-    if (mail) data.email = reply;
-    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000);
+    const data = { subject, name: f.name.value.trim(), contact: reply, message: f.message.value.trim(), botcheck: f.botcheck.checked };
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 30000);
     try {
-      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), signal: stop.signal });
+      const r = await fetch(`https://script.google.com/macros/s/${encodeURIComponent(CONTACT.form)}/exec`, { method: 'POST', body: JSON.stringify(data), signal: stop.signal });
       const answer = await r.json();
       if (!r.ok || !answer.success) throw new Error(answer.message || r.status);
       const done = document.createElement('p');
