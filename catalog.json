@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0016",
+    "type": "stamp",
+    "country": "GR",
+    "year": null,
+    "title_el": "Greece [51] #16",
+    "title_en": "Greece [51] #16",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 5,
+    "status": "available",
+    "images": [
+      "L-0016-90683a2cfaf0.jpg",
+      "L-0016-e5d079c7a356.jpg"
+    ],
+    "notes_el": "Λοτ από 51 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 25,75€.",
+    "notes_en": "Lot of 51 stamps, used. StampWorld catalogue value: 25,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0015",
     "type": "stamp",
     "country": "GR",
