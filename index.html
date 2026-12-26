@@ -132,6 +132,20 @@
   .contact-btn:hover { background: var(--rubric); border-color: var(--rubric); }
   .contact-btn.disabled { color: var(--ink-soft); background: none; border-color: var(--line); }
   .contact-btn svg { width: 18px; height: 18px; }
+  .msg-box { margin-top: 12px; border: 1px solid var(--line); }
+  .msg-box summary { min-height: 46px; padding: 9px 14px; font-size: 18px; text-align: center; cursor: pointer; }
+  .msg-box summary:hover { color: var(--rubric); }
+  .msg-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 6px 14px 14px; }
+  .msg-form .wide { grid-column: 1 / -1; }
+  .msg-form label { font-style: italic; color: var(--ink-soft); }
+  .msg-form input:not([type=checkbox]), .msg-form textarea { display: block; width: 100%; min-height: 44px; margin-top: 4px; padding: 8px 10px; font: inherit; font-style: normal; font-size: 18px; color: var(--ink); background: none; border: 1px solid var(--ink-soft); border-radius: 2px; resize: vertical; }
+  .msg-form .contact-btn { width: 100%; font-family: inherit; cursor: pointer; }
+  .msg-form .contact-btn:disabled { opacity: 0.6; cursor: default; }
+  .msg-form p { margin: 0; }
+  .msg-state { color: var(--rubric); }
+  .msg-state:empty { display: none; }
+  .msg-note { font-size: 16px; color: var(--ink-soft); }
+  .msg-done { margin: 0; padding: 8px 14px 16px; text-align: center; font-size: 19px; }
 
   .notebook-header { padding: 24px 76px 12px 30px; border-bottom: 3px double var(--line); }
   .notebook-header .label { color: var(--rubric); font-style: italic; }
@@ -358,7 +372,8 @@
     viber:     "306909409701",
     whatsapp:  "306909409701",
     messenger: "61598109330885",
-    email:     "you@example.com"
+    email:     "you@example.com",
+    form:      ""
   };
 
   // a button is shown only when its real details have been filled in
@@ -464,7 +479,13 @@
       unavailable: 'Δεν διαθέσιμο πια',
       bulkMsgIntro: 'Γεια σας, ενδιαφέρομαι για τα παρακάτω κομμάτια:',
       bulkMsgTotal: 'Σύνολο',
-      addedMicro: 'Στο σημειωματάριο'
+      addedMicro: 'Στο σημειωματάριο',
+      formOpen: 'Γράψτε μου από εδώ', formName: 'Όνομα', formReply: 'Τηλέφωνο ή email', formText: 'Μήνυμα',
+      formSend: 'Αποστολή', formSending: 'Στέλνεται…',
+      formDone: 'Το μήνυμα στάλθηκε. Θα σας απαντήσω στο τηλέφωνο ή στο email που γράψατε.',
+      formFailed: 'Το μήνυμα δεν στάλθηκε. Δοκιμάστε ξανά ή γράψτε μου με άλλον τρόπο.',
+      formBadReply: 'Γράψτε ένα σωστό τηλέφωνο ή email, για να μπορώ να απαντήσω.',
+      formNote: 'Το μήνυμα μού έρχεται με email μέσω της υπηρεσίας Web3Forms.'
     },
     en: {
       searchPlaceholder: 'Search…',
@@ -492,7 +513,13 @@
       unavailable: 'No longer available',
       bulkMsgIntro: "Hello, I'm interested in the following pieces:",
       bulkMsgTotal: 'Total',
-      addedMicro: 'Added to notebook'
+      addedMicro: 'Added to notebook',
+      formOpen: 'Write to me here', formName: 'Name', formReply: 'Phone or email', formText: 'Message',
+      formSend: 'Send', formSending: 'Sending…',
+      formDone: 'Your message was sent. I will reply to the phone or email you gave.',
+      formFailed: 'Your message was not sent. Please try again or contact me another way.',
+      formBadReply: 'Please enter a valid phone number or email so I can reply.',
+      formNote: 'Your message reaches me by email through the Web3Forms service.'
     }
   };
 
@@ -626,6 +653,56 @@
     }).join('');
   }
 
+  // ---------- message form (Web3Forms), shown only when CONTACT.form has a key ----------
+  function mountForm(before, text, subject) {
+    if (!has('form') || !before) return;
+    const L = LABELS[state.lang];
+    const box = document.createElement('details');
+    box.className = 'msg-box';
+    box.innerHTML = `
+      <summary>${L.formOpen}</summary>
+      <form class="msg-form">
+        <label>${L.formName}<input name="name" autocomplete="name" maxlength="80" required></label>
+        <label>${L.formReply}<input name="reply" maxlength="120" required></label>
+        <label class="wide">${L.formText}<textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <button class="contact-btn wide">${L.formSend}</button>
+        <p class="msg-state wide" role="status"></p>
+        <p class="msg-note wide">${L.formNote}</p>
+      </form>`;
+    const form = box.querySelector('form');
+    form.elements.message.value = text;
+    form.addEventListener('submit', e => { e.preventDefault(); sendForm(form, subject, L); });
+    before.before(box);
+  }
+  async function sendForm(form, subject, L) {
+    const f = form.elements, note = form.querySelector('.msg-state'), button = form.querySelector('button');
+    const reply = f.reply.value.trim();
+    const mail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(reply);
+    if (!mail && reply.replace(/\D/g, '').length < 8) { note.textContent = L.formBadReply; f.reply.focus(); return; }
+    if (button.disabled) return;
+    button.disabled = true;
+    note.textContent = L.formSending;
+    const data = { access_key: CONTACT.form, subject, from_name: 'Περί Συλλογής', name: f.name.value.trim(), contact: reply, message: f.message.value.trim(), botcheck: f.botcheck.checked };
+    if (mail) data.email = reply;
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000);
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), signal: stop.signal });
+      const answer = await r.json();
+      if (!r.ok || !answer.success) throw new Error(answer.message || r.status);
+      const done = document.createElement('p');
+      done.className = 'msg-done';
+      done.setAttribute('role', 'status');
+      done.textContent = L.formDone;
+      form.replaceWith(done);
+    } catch (e) {
+      note.textContent = L.formFailed;
+      button.disabled = false;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
   function openModal(id) {
     const item = CATALOG.find(i => i.id === id);
     if (!item) return;
@@ -677,6 +754,7 @@
             ${has('messenger') ? `<a class="contact-btn messenger" href="${messengerUrl}" target="_blank" rel="noopener">${fbSvg} ${L.messenger}</a>` : ''}
             ${has('email') ? `<a class="contact-btn email" href="${mailUrl}">${mailSvg} ${L.email}</a>` : ''}
           </div>
+          <span class="form-here"></span>
         </div>`;
     }
 
@@ -701,6 +779,7 @@
         ${contactHtml}
       </div>
     `;
+    mountForm(document.querySelector('#modal-content .form-here'), msgText, `${L.msgSubject} ${item.id}`);
     document.getElementById('modal').classList.add('open');
   }
 
@@ -849,6 +928,7 @@
       </div>
       ${sendButtons}
     `;
+    if (canSend) mountForm(container.querySelector('.clear-btn'), bulkMsg, `${L.msgSubject} ${sendableItems.length}x`);
   }
 
   async function init() {
