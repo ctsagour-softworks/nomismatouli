@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0017",
+    "type": "stamp",
+    "country": "Australia",
+    "year": null,
+    "title_el": "Australia [34] #17",
+    "title_en": "Australia [34] #17",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3.5,
+    "status": "available",
+    "images": [
+      "L-0017-ecf5fcea03d5.jpg",
+      "L-0017-d0cf519addb7.jpg"
+    ],
+    "notes_el": "Λοτ από 34 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 0€.",
+    "notes_en": "Lot of 34 stamps, used. StampWorld catalogue value: 0€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0016",
     "type": "stamp",
     "country": "GR",
