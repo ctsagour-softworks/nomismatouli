@@ -39,6 +39,25 @@
     "son_note_en": ""
   },
   {
+    "id": "L-0018",
+    "type": "stamp",
+    "country": "TR",
+    "year": null,
+    "title_el": "Turkey [23] #18",
+    "title_en": "Turkey [23] #18",
+    "catalog_ref": "",
+    "grade": "USED/MINT",
+    "price_eur": 2.5,
+    "status": "available",
+    "images": [
+      "L-0018-5b2e188f8fb2.jpg"
+    ],
+    "notes_el": "Λοτ από 23 γραμματόσημα, σφραγισμένα και ασφράγιστα.",
+    "notes_en": "Lot of 23 stamps, used & mint.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0017",
     "type": "stamp",
     "country": "Australia",
