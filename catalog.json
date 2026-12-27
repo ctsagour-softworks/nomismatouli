@@ -1,5 +1,24 @@
 [
   {
+    "id": "L-0022",
+    "type": "stamp",
+    "country": "Hungary",
+    "year": null,
+    "title_el": "Hungary [22] #22",
+    "title_en": "Hungary [22] #22",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 2,
+    "status": "available",
+    "images": [
+      "L-0022-400796f11908.jpg"
+    ],
+    "notes_el": "Λοτ από 22 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 1€.",
+    "notes_en": "Lot of 22 stamps, used. StampWorld catalogue value: 1€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0021",
     "type": "stamp",
     "country": "Romania",
