@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0021",
+    "type": "stamp",
+    "country": "Romania",
+    "year": null,
+    "title_el": "Romania [40] #21",
+    "title_en": "Romania [40] #21",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 4,
+    "status": "available",
+    "images": [
+      "L-0021-ced55fcaf5b3.jpg",
+      "L-0021-c8af59eff698.jpg"
+    ],
+    "notes_el": "Λοτ από 40 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 9€.",
+    "notes_en": "Lot of 40 stamps, used. StampWorld catalogue value: 9€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0020",
     "type": "stamp",
     "country": "Sao Tome And Principe",
