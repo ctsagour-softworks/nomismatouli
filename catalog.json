@@ -1,5 +1,24 @@
 [
   {
+    "id": "L-0023",
+    "type": "stamp",
+    "country": "Mozambique Company",
+    "year": null,
+    "title_el": "Mozambique Company [6] #23",
+    "title_en": "Mozambique Company [6] #23",
+    "catalog_ref": "",
+    "grade": "MINT",
+    "price_eur": 2,
+    "status": "available",
+    "images": [
+      "L-0023-f8b0e8dece0a.jpg"
+    ],
+    "notes_el": "Λοτ από 6 γραμματόσημα, ασφράγιστα.",
+    "notes_en": "Lot of 6 stamps, mint.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0022",
     "type": "stamp",
     "country": "Hungary",
