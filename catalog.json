@@ -1,5 +1,24 @@
 [
   {
+    "id": "L-0024",
+    "type": "stamp",
+    "country": "Sao Tome And Principe",
+    "year": null,
+    "title_el": "Sao Tome And Principe [9] #24",
+    "title_en": "Sao Tome And Principe [9] #24",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3,
+    "status": "available",
+    "images": [
+      "L-0024-2b245fc13e5f.jpg"
+    ],
+    "notes_el": "Λοτ από 9 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 15€.",
+    "notes_en": "Lot of 9 stamps, used. StampWorld catalogue value: 15€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0023",
     "type": "stamp",
     "country": "Mozambique Company",
