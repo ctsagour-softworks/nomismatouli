@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0019",
+    "type": "stamp",
+    "country": "IT",
+    "year": null,
+    "title_el": "Italy [44] #19",
+    "title_en": "Italy [44] #19",
+    "catalog_ref": "",
+    "grade": "USED/MINT",
+    "price_eur": 4,
+    "status": "available",
+    "images": [
+      "L-0019-01e10aec5c13.jpg",
+      "L-0019-5e19b76cf197.jpg"
+    ],
+    "notes_el": "Λοτ από 44 γραμματόσημα, σφραγισμένα και ασφράγιστα.",
+    "notes_en": "Lot of 44 stamps, used & mint.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0017",
     "type": "stamp",
     "country": "Australia",
