@@ -1,5 +1,24 @@
 [
   {
+    "id": "L-0020",
+    "type": "stamp",
+    "country": "Sao Tome And Principe",
+    "year": null,
+    "title_el": "Sao Tome And Principe [6] #20",
+    "title_en": "Sao Tome And Principe [6] #20",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 2.5,
+    "status": "available",
+    "images": [
+      "L-0020-b19f3ffdd809.jpg"
+    ],
+    "notes_el": "Λοτ από 6 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 15€.",
+    "notes_en": "Lot of 6 stamps, used. StampWorld catalogue value: 15€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0019",
     "type": "stamp",
     "country": "IT",
