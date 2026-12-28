@@ -210,6 +210,8 @@
   .meetup-list li { padding: 12px 0; font-size: 20px; border-bottom: 1px solid rgba(201, 154, 60, 0.35); }
   .meetup-list .num { display: none; }
   footer { padding: 34px 20px 40px; text-align: center; font-style: italic; color: var(--ink-soft); }
+  footer .visits { display: block; margin-top: 8px; font-size: 13px; font-variant-numeric: tabular-nums; }
+  footer .visits[hidden] { display: none; }
   footer .heart { color: var(--rubric); font-style: normal; }
 
   @media (max-width: 820px) {
@@ -398,6 +400,7 @@
 <footer>
   <span class="el">Φτιαγμένο με <span class="heart">♥</span> στην Κω, 2026</span>
   <span class="en">Made with <span class="heart">♥</span> on Kos, 2026</span>
+  <span class="visits" id="visits" hidden></span>
 </footer>
 
 <div class="modal-backdrop" id="modal" onclick="if(event.target===this)closeModal()">
@@ -431,12 +434,13 @@
     whatsapp:  "306909409701",
     messenger: "61598109330885",
     email:     "ctsagour@gmail.com",
-    form:      "AKfycbybrIwA46QloCfywwwodOW9QrGFPZDHTJP2DIe3S-svM15VWJ4RNkad0TWFHT85edsNJA"
+    form:      "AKfycbybrIwA46QloCfywwwodOW9QrGFPZDHTJP2DIe3S-svM15VWJ4RNkad0TWFHT85edsNJA",
+    visits:    ""
   };
 
   // a button is shown only when its real details have been filled in
   const has = k => k === 'form' ? /^AKfy/.test(CONTACT.form || '') : !!CONTACT[k] && !/XXX|^your\.|@example\./.test(CONTACT[k]);
-  const anyContact = () => Object.keys(CONTACT).some(has);
+  const anyContact = () => Object.keys(CONTACT).some(k => k !== 'visits' && has(k));
 
   // 4.5 -> 4,50€ in Greek, 4.50€ in English
   const euro = v => { const s = Number.isInteger(+v) ? String(+v) : (+v).toFixed(2); return (state.lang === 'el' ? s.replace('.', ',') : s) + '€'; };
@@ -612,6 +616,7 @@
     document.getElementById('btn-el').classList.toggle('active', lang === 'el');
     document.getElementById('btn-en').classList.toggle('active', lang === 'en');
     document.getElementById('search').placeholder = LABELS[lang].searchPlaceholder;
+    showVisits();
     render();
     renderContact();
   }
@@ -1020,7 +1025,33 @@
     if (canSend) mountForm(container.querySelector('.clear-btn'), bulkMsg, `${L.msgSubject} ${sendableItems.length}x`);
   }
 
+  // ---------- visits: counted by GoatCounter without cookies, only when CONTACT.visits has the account's name ----------
+  let visits = null;
+
+  function showVisits() {
+    const at = document.getElementById('visits');
+    at.hidden = !visits;
+    if (visits) at.textContent = (state.lang === 'el' ? 'Επισκέψεις: ' : 'Visits: ') + visits.toLocaleString(state.lang === 'el' ? 'el-GR' : 'en-GB');
+  }
+
+  async function countVisit() {
+    if (!/^[a-z0-9][a-z0-9-]{1,49}$/.test(CONTACT.visits)) return;
+    const site = `https://${CONTACT.visits}.goatcounter.com`;
+    window.goatcounter = { path: location.pathname };
+    const s = document.createElement('script');
+    s.async = true;
+    s.dataset.goatcounter = site + '/count';
+    s.src = 'https://gc.zgo.at/count.js';
+    document.head.appendChild(s);
+    try {
+      const r = await fetch(site + '/counter/TOTAL.json');
+      if (r.ok) visits = +String((await r.json()).count).replace(/\D/g, '');
+    } catch (e) { /* without a number the line stays hidden */ }
+    showVisits();
+  }
+
   async function init() {
+    countVisit();
     showView();
     loadNotebook();
     await loadCatalog();
