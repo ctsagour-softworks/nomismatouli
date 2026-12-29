@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0029",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [67] #29",
+    "title_en": "Germany, Federal Republic [67] #29",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 4,
+    "status": "available",
+    "images": [
+      "L-0029-c613a543139a.jpg",
+      "L-0029-3d89f25b74c3.jpg"
+    ],
+    "notes_el": "Λοτ από 67 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 27,50€.",
+    "notes_en": "Lot of 67 stamps, used. StampWorld catalogue value: 27,50€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0028",
     "type": "stamp",
     "country": "DE",
