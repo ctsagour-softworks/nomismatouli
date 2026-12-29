@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0025",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [58] #25",
+    "title_en": "Germany, Federal Republic [58] #25",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3.5,
+    "status": "available",
+    "images": [
+      "L-0025-73968a679358.jpg",
+      "L-0025-ecfe617c8ed8.jpg"
+    ],
+    "notes_el": "Λοτ από 58 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 20,25€.",
+    "notes_en": "Lot of 58 stamps, used. StampWorld catalogue value: 20,25€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0024",
     "type": "stamp",
     "country": "Sao Tome And Principe",
