@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0028",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [60] #28",
+    "title_en": "Germany, Federal Republic [60] #28",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 4,
+    "status": "available",
+    "images": [
+      "L-0028-896c88e81f21.jpg",
+      "L-0028-30e51a9ea825.jpg"
+    ],
+    "notes_el": "Λοτ από 60 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 18,25€.",
+    "notes_en": "Lot of 60 stamps, used. StampWorld catalogue value: 18,25€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0027",
     "type": "stamp",
     "country": "DE",
