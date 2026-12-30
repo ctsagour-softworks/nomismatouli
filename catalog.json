@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0032",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [73] #32",
+    "title_en": "Germany, Federal Republic [73] #32",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3.5,
+    "status": "available",
+    "images": [
+      "L-0032-c9f764b9d5c0.jpg",
+      "L-0032-7733725a14a7.jpg"
+    ],
+    "notes_el": "Λοτ από 73 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 21,75€.",
+    "notes_en": "Lot of 73 stamps, used. StampWorld catalogue value: 21,75€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0031",
     "type": "stamp",
     "country": "DE",
