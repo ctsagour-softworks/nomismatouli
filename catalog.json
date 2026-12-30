@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0033",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [61] #33",
+    "title_en": "Germany, Federal Republic [61] #33",
+    "catalog_ref": "",
+    "grade": "",
+    "price_eur": 3,
+    "status": "available",
+    "images": [
+      "L-0033-60633e1ce4ad.jpg",
+      "L-0033-0d4bb20eef85.jpg"
+    ],
+    "notes_el": "Λοτ από 61 γραμματόσημα.",
+    "notes_en": "Lot of 61 stamps.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0032",
     "type": "stamp",
     "country": "DE",
