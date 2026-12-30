@@ -1,5 +1,24 @@
 [
   {
+    "id": "L-0034",
+    "type": "stamp",
+    "country": "Yemen",
+    "year": null,
+    "title_el": "Yemen [1] #34",
+    "title_en": "Yemen [1] #34",
+    "catalog_ref": "",
+    "grade": "MNH",
+    "price_eur": 8,
+    "status": "available",
+    "images": [
+      "L-0034-4a8a9b63e6e3.jpg"
+    ],
+    "notes_el": "Λοτ από 1 γραμματόσημο, ασφράγιστα LUX. Αξία καταλόγου StampWorld: 0€.",
+    "notes_en": "Lot of 1 stamp, mint never hinged (MNH). StampWorld catalogue value: 0€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0033",
     "type": "stamp",
     "country": "DE",
