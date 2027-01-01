@@ -32,8 +32,8 @@
     "images": [
       "L-0035-f077c1f26a0e.jpg"
     ],
-    "notes_el": "Λοτ από 13 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 0€.",
-    "notes_en": "Lot of 13 stamps, used. StampWorld catalogue value: 0€.",
+    "notes_el": "Λοτ από 13 γραμματόσημα, σφραγισμένα.",
+    "notes_en": "Lot of 13 stamps, used.",
     "son_note_el": "",
     "son_note_en": ""
   },
@@ -54,7 +54,9 @@
     "notes_el": "Λοτ από 1 γραμματόσημο, ασφράγιστα LUX.",
     "notes_en": "Lot of 1 stamp, mint never hinged (MNH).",
     "son_note_el": "",
-    "son_note_en": ""
+    "son_note_en": "",
+    "was_eur": 8,
+    "was_until": "2027-01-31"
   },
   {
     "id": "L-0033",
