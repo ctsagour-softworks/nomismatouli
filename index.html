@@ -88,6 +88,13 @@
   .card-id { position: absolute; top: 7px; left: 40px; font-size: 16px; color: var(--ink-soft); font-variant-numeric: lining-nums; }
   .price-tag { position: absolute; top: 3px; right: 18px; font-family: var(--title); font-size: 23px; line-height: 32px; color: var(--rubric); font-variant-numeric: lining-nums; }
   .card.sold .price-tag { color: var(--ink-soft); text-decoration: line-through; }
+  .was { margin-right: 7px; font-size: 0.72em; color: var(--ink-soft); text-decoration: line-through; }
+  /* the price fell: a wax seal on the corner of the picture */
+  .drop { display: grid; place-content: center; width: 82px; height: 82px; border-radius: 50%; text-align: center; font-family: var(--title); font-weight: 700; color: var(--leaf); background: radial-gradient(circle at 36% 30%, #c04a38, var(--rubric) 58%, #741910); box-shadow: 0 0 0 1px rgba(248, 240, 221, 0.55) inset, 0 0 0 4px var(--rubric) inset, 0 0 0 5px rgba(248, 240, 221, 0.4) inset, 0 3px 7px rgba(43, 29, 18, 0.5); font-variant-numeric: lining-nums; }
+  .drop small { display: block; font-size: 12px; line-height: 1.05; font-weight: 400; }
+  .drop b { display: block; font-size: 23px; line-height: 1.1; }
+  .card .drop { position: absolute; top: 48px; right: 8px; transform: rotate(8deg); pointer-events: none; }
+  .modal-price .drop { display: inline-grid; vertical-align: middle; margin-left: 16px; transform: rotate(8deg); }
   .photo-wrap { overflow: hidden; }
   .photo-wrap img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
   .photo-wrap.no-image { aspect-ratio: 1; border: 1px dashed var(--line); display: grid; place-items: center; }
@@ -520,6 +527,7 @@
       showing: 'Βλέπετε', of: 'από', items: 'κομμάτια',
       none: 'Δεν βρέθηκε τίποτα με αυτά τα κριτήρια.',
       loadError: 'Δεν φορτώθηκε ο κατάλογος.',
+      dropped: 'Πτώση<br>τιμής', was: 'Από',
       front: 'Εμπρός', back: 'Πίσω',
       catalog: 'Κατάλογος', grade: 'Κατάσταση', year: 'Έτος', country: 'Χώρα',
       contactHeading: 'Επικοινωνία',
@@ -554,6 +562,7 @@
       showing: 'Showing', of: 'of', items: 'pieces',
       none: 'Nothing matches those filters.',
       loadError: 'Could not load catalog.',
+      dropped: 'Price<br>drop', was: 'Was',
       front: 'Front', back: 'Back',
       catalog: 'Catalog', grade: 'Grade', year: 'Year', country: 'Country',
       contactHeading: 'Get in touch',
@@ -647,6 +656,20 @@
     return null;
   }
 
+  // a price that fell: the whole per cent, never rounded up, until the day that the app gives
+  function dropOf(item) {
+    const until = new Date(item.was_until + 'T23:59:59');
+    if ((item.status || 'available') !== 'available' || !(item.was_eur > item.price_eur) || !(until >= new Date())) return 0;
+    return Math.floor((item.was_eur - item.price_eur) / item.was_eur * 100 + 1e-9);
+  }
+  function dropHTML(item) {
+    const n = dropOf(item);
+    return n ? `<span class="drop"><small>${LABELS[state.lang].dropped}</small><b>−${n}%</b></span>` : '';
+  }
+  function wasHTML(item) {
+    return dropOf(item) ? `<s class="was" aria-label="${LABELS[state.lang].was} ${euro(item.was_eur)}">${euro(item.was_eur)}</s>` : '';
+  }
+
   function cardPhotoHTML(item) {
     const L = LABELS[state.lang];
     const src = getImgSrc(item, 0);
@@ -701,7 +724,8 @@
         <article class="card ${item.status || 'available'}">
           <div onclick="openModal('${item.id}')" style="cursor:pointer;">
             ${cardPhotoHTML(item)}
-            <div class="price-tag">${euro(item.price_eur)}</div>
+            <div class="price-tag">${wasHTML(item)}${euro(item.price_eur)}</div>
+            ${dropHTML(item)}
             ${statusLabel ? `<div class="status-overlay">${statusLabel}</div>` : ''}
             <div class="card-body">
               <h4 class="card-title">${title || item.id}</h4>
@@ -837,7 +861,7 @@
         </div>
         ${notes ? `<p class="modal-notes">${notes}</p>` : ''}
         ${sonNote ? `<div class="son-note"><span class="quote-mark">"</span>${sonNote}</div>` : ''}
-        <div class="modal-price">${euro(item.price_eur)}</div>
+        <div class="modal-price">${wasHTML(item)}${euro(item.price_eur)}${dropHTML(item)}</div>
         ${notebookBtnModal}
         ${contactHtml}
       </div>
