@@ -1,5 +1,25 @@
 [
   {
+    "id": "L-0037",
+    "type": "stamp",
+    "country": "DE",
+    "year": null,
+    "title_el": "Germany, Federal Republic [60] #37",
+    "title_en": "Germany, Federal Republic [60] #37",
+    "catalog_ref": "",
+    "grade": "USED",
+    "price_eur": 3.5,
+    "status": "available",
+    "images": [
+      "L-0037-7f2d76e7656b.jpg",
+      "L-0037-c0c95b7ced4b.jpg"
+    ],
+    "notes_el": "Λοτ από 60 γραμματόσημα, σφραγισμένα. Αξία καταλόγου StampWorld: 26,50€.",
+    "notes_en": "Lot of 60 stamps, used. StampWorld catalogue value: 26,50€.",
+    "son_note_el": "",
+    "son_note_en": ""
+  },
+  {
     "id": "L-0036",
     "type": "stamp",
     "country": "New Zealand",
